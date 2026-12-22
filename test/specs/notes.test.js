@@ -100,4 +100,16 @@ describe('Component 3 - Notes tab', () => {
         await caseNotes.search(caseNotes.milestoneNote)
         await expect(caseNotes.note(caseNotes.milestoneNote)).toBeDisplayed()
     })
+
+    // Also uses the note from the milestone test
+    it('clears the search text with the clear button', async () => {
+        await caseNotes.openTab('caseNotes')
+        await caseNotes.search('no note has this text')
+        await expect(caseNotes.note(caseNotes.milestoneNote)).not.toBeDisplayed()
+
+        await caseNotes.clearSearch()
+
+        await expect(caseNotes.searchInput).toHaveValue('')
+        await expect(caseNotes.note(caseNotes.milestoneNote)).toBeDisplayed()
+    })
 })

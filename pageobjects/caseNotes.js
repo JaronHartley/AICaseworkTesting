@@ -18,6 +18,9 @@ class CaseNotes {
     get addNoteButton() { return $('[data-testid="case-note-add-button"]') }
     get searchInput() { return $('[data-testid="search-input"]') }
 
+    // Has no data-testid, so find it inside the search box
+    get clearSearchButton() { return $('//input[@data-testid="search-input"]/following-sibling::span//button') }
+
     // Milestone, task and event panels share this tab
     get discussionTab() { return $('button[role="tab"][value="Discussion"]') }
     get documentNotesTab() { return $('[data-testid="document-drawer-tab-notes"]') }
@@ -76,6 +79,10 @@ class CaseNotes {
 
     async search(text) {
         await this.searchInput.setValue(text)
+    }
+
+    async clearSearch() {
+        await this.clearSearchButton.click()
     }
 
     // Gives the list time to load before deciding it is empty
