@@ -12,17 +12,25 @@ Component 1 - Login page
     - Negative test the login process
     - Click on ToS
     - Click on forgot password
-Component 2 - Account switch button
+Component 2 - Header action buttons
     - Click on the active account
     - Click on ToS, Privacy Policy, and Data Processing Agreement
     - Click on active account settings
     - Click on your non-active account
     - Repeat steps after switching accounts
+    - Return to Scale account
+    - Click on Notifications
+        - Dismiss individual notifications
+        - Dismiss all notifications
+        - Change a case status and refresh the page to add a new notification to the notifications menu
+    - Switch to Dark mode and back
+    - Log out and back in
 Component 3 - Notes tab
     - Add a new note
     - Go to an existing milestone, or add one if none exist. Add a note in the milestone
-    - Repeat step 2 with a task a document and an event
+    - Repeat step 2 with a task, a document, and an event
     - Search for an existing note.
+    - Confirm that the clear text button in the search bar clears the text
 Component 4 - Create Client Button
     Do a positive test
         - Fill out every box with valid inputs
