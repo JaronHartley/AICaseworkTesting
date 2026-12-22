@@ -1,13 +1,13 @@
 import { expect } from '@wdio/globals'
 import loginPage from '../../pageobjects/loginPage.js'
-import accountMenu from '../../pageobjects/accountMenu.js'
+import headerActions from '../../pageobjects/headerActions.js'
 import caseNotes from '../../pageobjects/caseNotes.js'
 
 describe('Component 3 - Notes tab', () => {
     before(async () => {
         await loginPage.open()
         await loginPage.loginWithTestAccount()
-        await accountMenu.ensureActive(accountMenu.firstAccount)
+        await headerActions.ensureActive(headerActions.firstAccount)
     })
 
     beforeEach(async () => {
