@@ -1,0 +1,1 @@
+Document used by the automated notes tests.

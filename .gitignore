@@ -1,0 +1,7 @@
+.wdio/session/
+node_modules/
+.agents/
+*.DS_Store/
+**/credentials.js
+.claude/settings.local.json
+pageHTML/
